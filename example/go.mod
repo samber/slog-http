@@ -1,6 +1,6 @@
 module example
 
-go 1.21
+go 1.25.0
 
 replace github.com/samber/slog-http => ../
 
@@ -15,5 +15,5 @@ require (
 	github.com/samber/slog-multi v1.0.0 // indirect
 	go.opentelemetry.io/otel v1.29.0 // indirect
 	go.opentelemetry.io/otel/trace v1.29.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
